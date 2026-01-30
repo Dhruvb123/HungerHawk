@@ -1,5 +1,6 @@
 ﻿using BackEnd.Data;
 using BackEnd.Models;
+using BackEnd.Services;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
@@ -9,6 +10,13 @@ namespace BackEnd.Controllers
     [ApiController]
     public class AuthController : ControllerBase
     {
+        private readonly TokenService _tokenService;
+
+        public AuthController(TokenService tokenService)
+        {
+            _tokenService = tokenService;
+        }
+
         [HttpPost("login")]
         public IActionResult Login(UserModel user)
         {
@@ -27,7 +35,20 @@ namespace BackEnd.Controllers
                 });
             }
 
-            return Ok();
+            var token = _tokenService.GenerateJwtToken(user);
+
+            // JWT
+            var cookieOptions = new CookieOptions
+            {
+                HttpOnly = true,
+                Secure = true,
+                SameSite = SameSiteMode.Strict,
+                Expires = DateTime.Now.AddMinutes(30)
+            };
+
+            Response.Cookies.Append("jwt_token", token, cookieOptions);
+
+            return Ok(new { message = "Login Successful"});
         }
 
         [HttpPost("register")]
@@ -38,14 +59,24 @@ namespace BackEnd.Controllers
                 return BadRequest(ModelState);
             }
 
-            var cur = User.Users.FirstOrDefault(x => x.Email == model.Email);
+            var cur = UserStore.Users.FirstOrDefault(x => x.Email == model.Email);
+
+            if (cur != null)
+            {
+                return Conflict(new { message = "A user with this email already exists." });
+            }
 
             string hashedPassword = HashPassword(model.Password);
 
-            
-            
+            var newUser = new UserModel
+            {
+                Email = model.Email,
+                Password = hashedPassword
+            };
 
-            return Ok();
+            UserStore.Users.Add(newUser);
+
+            return Ok(new { message = "Registration successful!" });
         }
 
         // Utility Functions

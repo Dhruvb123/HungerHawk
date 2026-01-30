@@ -2,7 +2,7 @@
 
 namespace BackEnd.Data
 {
-    public class User
+    public class UserStore
     {
         public static List<UserModel> Users = new List<UserModel>(){};
     }
