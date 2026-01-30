@@ -30,3 +30,13 @@ E:\.NET Project\HungerHawk\BackEnd\obj\Debug\net8.0\refint\BackEnd.dll
 E:\.NET Project\HungerHawk\BackEnd\obj\Debug\net8.0\BackEnd.pdb
 E:\.NET Project\HungerHawk\BackEnd\obj\Debug\net8.0\BackEnd.genruntimeconfig.cache
 E:\.NET Project\HungerHawk\BackEnd\obj\Debug\net8.0\ref\BackEnd.dll
+E:\.NET Project\HungerHawk\BackEnd\bin\Debug\net8.0\BCrypt.Net-Next.dll
+E:\.NET Project\HungerHawk\BackEnd\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:\.NET Project\HungerHawk\BackEnd\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\.NET Project\HungerHawk\BackEnd\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\.NET Project\HungerHawk\BackEnd\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\.NET Project\HungerHawk\BackEnd\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\.NET Project\HungerHawk\BackEnd\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\.NET Project\HungerHawk\BackEnd\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\.NET Project\HungerHawk\BackEnd\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\.NET Project\HungerHawk\BackEnd\obj\Debug\net8.0\BackEnd.sourcelink.json

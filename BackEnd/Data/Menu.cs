@@ -54,11 +54,11 @@ namespace BackEnd.Repository
         {
             new() { ItemId=201, RestaurantId=3001, Title="Burger + Fries + Coke", Price=249, Description="Classic combo", Image="combo1.jpg"},
             new() { ItemId=202, RestaurantId=3001, Title="Pizza + Garlic Bread", Price=329, Description="Pizza combo", Image="combo2.jpg"},
-            new() { ItemId=203, RestaurantId=3001, Title="Chicken Burger + Nuggets", Price=299, Description="Chicken combo", Image="combo3.jpg"},
+            new() { ItemId=203, RestaurantId=3001, Title="Chicken Burger + Nuggets + Fries", Price=299, Description="Chicken combo", Image="combo3.jpg"},
             new() { ItemId=204, RestaurantId=3001, Title="Veg Burger + Shake", Price=239, Description="Veg delight combo", Image="combo4.jpg"},
             new() { ItemId=205, RestaurantId=3001, Title="Paneer Pizza + Drink", Price=349, Description="Paneer combo", Image="combo5.jpg"},
 
-            new() { ItemId=206, RestaurantId=3001, Title="Wrap + Fries + Shake", Price=279, Description="Wrap combo", Image="combo6.jpg"},
+            new() { ItemId=206, RestaurantId=3001, Title="Fries + Shake", Price=279, Description="Wrap combo", Image="combo6.jpg"},
             new() { ItemId=207, RestaurantId=3001, Title="2 Burgers + Fries", Price=299, Description="Double burger combo", Image="combo7.jpg"},
             new() { ItemId=208, RestaurantId=3001, Title="Pizza + Wings + Coke", Price=399, Description="Party combo", Image="combo8.jpg"},
             new() { ItemId=209, RestaurantId=3001, Title="Nuggets + Shake + Fries", Price=259, Description="Snack combo", Image="combo9.jpg"},
